@@ -122,7 +122,9 @@ const contactHref = (intent: 'info' | 'viewing') =>
   
   .product-image-section {
     position: sticky;
-    top: 120px;
+    /* Sticky header is ~116px tall: leave a full gap below it so the photo
+       card never butts against (or its shadow slides under) the header. */
+    top: 148px;
     height: fit-content;
   }
   
